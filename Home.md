@@ -27,7 +27,8 @@
 
 ***
 
-We had an old RC car that didn't really work well. the RC car rebuilt using mbed and other electronics with extra functionalities added such as Bluetooth control and a back-up sensor using sonar radars, audio output and LED strips.
+We had an old RC car that didn't really work well. the RC car was rebuilt using a mbed controller and other electronics with extra functionalities added such as Bluetooth control and a back-up sensor using sonar radars, audio output and LED strips.
+An interface was created on the Adafruit Bluetooth app to control the servo motor and a Hbridge to control a DC Motor. the servo motor controlled the front wheels which turned the car and the DC motor controlled the back wheels that controlled the speed of the car. The sonar sensor worked  with the led strip to detect when an object was within a 300 mm range of the front or back of the car. 
 
 Tasks Completed 
 * Modify the Adafruit Bluetooth app to create controls for the car
@@ -52,6 +53,7 @@ Tasks Completed
 * 2x HC-SR04 Sonar Sensor
 * Android phone - Bluefruit LE Connect for iOS and Android
 * DC Motor
+* Servo motor
 * old RC car
 * Sparkfun Speaker 8ohm .5W 
 

@@ -8,6 +8,10 @@ Georgia Institute Technology
 ![4180 project](https://user-images.githubusercontent.com/104608117/165965612-7b5fe426-e1cc-431c-bf8a-ff6de588a52a.jpg)
 
 ***
+![IMG_6713](https://user-images.githubusercontent.com/104608117/165966545-0472f7cd-f2b0-4848-8e61-501e6719db3d.jpg)
+
+***
+
 
 ![IMG-2136](https://user-images.githubusercontent.com/104608117/165965660-41322448-bfe4-4345-b522-8e767adf6f80.jpg)
 

@@ -5,9 +5,17 @@
 Georgia Institute Technology 
 **Team Members: Rafael Laury,  Beaudly Leriche, Andrew Cline, Ashaan Facey, Colin Chen**
 
+![4180 project](https://user-images.githubusercontent.com/104608117/165965612-7b5fe426-e1cc-431c-bf8a-ff6de588a52a.jpg)
+
+***
+
+![IMG-2136](https://user-images.githubusercontent.com/104608117/165965660-41322448-bfe4-4345-b522-8e767adf6f80.jpg)
+
+***
 
 
-![maxx](https://user-images.githubusercontent.com/104608117/165885133-9e6ee963-de83-4827-9f08-368202198940.jpeg)
+![IMG-2137](https://user-images.githubusercontent.com/104608117/165965689-2e52beb2-8dbd-4239-b4d4-6e74854d94e1.jpg)
+
 
 We had an old RC car that didn't really work well. the RC car rebuilt using mbed and other electronics with extra functionalities added such as Bluetooth control and a back-up sensor using sonar radars
 , audio output and LED strips 

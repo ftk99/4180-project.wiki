@@ -20,12 +20,14 @@ We had an old RC car that didn't really work well. the RC car rebuilt using mbed
 
 
 # Schematic and Connection Table
-![blockdiagram](https://user-images.githubusercontent.com/104608117/165953216-dbc6c2f3-0e07-41a8-a37c-52db7d618250.jpg)
+![ECE4180_schematic](https://user-images.githubusercontent.com/104608117/165953341-4bc718de-97da-4a4d-a380-9056d4d8bae1.png)
 
 
 # Source code 
 ```markdown
 Syntax highlighted code block
+
+
 ****************** put code here ****************
 
 

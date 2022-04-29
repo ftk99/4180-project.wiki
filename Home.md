@@ -25,7 +25,7 @@
 ![IMG-2137](https://user-images.githubusercontent.com/104608117/165965689-2e52beb2-8dbd-4239-b4d4-6e74854d94e1.jpg)
 
 
-We had an old RC car that didn't really work well. the RC car rebuilt using mbed and other electronics with extra functionalities added such as Bluetooth control and a back-up sensor using sonar radars
+We had an old RC car that didn't really work well. the RC car rebuilt using mbed and other electronics with extra functionalities added such as Bluetooth control and a back-up sensor using sonar radars, audio output and LED strips.
 
 Tasks Completed 
 * Modify the Adafruit Bluetooth app to create controls for the car
@@ -36,11 +36,13 @@ Tasks Completed
 * Add two LED strips to visualize the detection of the sonar sensors
 * Add a speaker and Class D Audio Amp to play a horn sound
 
-, audio output and LED strips 
+***
 
+# System Diagram
 
-![blockdiagram](https://user-images.githubusercontent.com/104608117/165888916-8e067445-3dc4-48bc-972b-630cb571f06e.jpg)
+![RC Car System Diagram](https://user-images.githubusercontent.com/104608117/165981328-82f3d639-f34f-40ad-9f55-aea9408a9540.png)
 
+***
 
 # Parts List
 

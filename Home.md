@@ -59,7 +59,7 @@ Tasks Completed
 
 *** 
 
-# Schematic and Connection Table
+# Schematic Diagram
 ![ECE4180_schematic](https://user-images.githubusercontent.com/104608117/165953341-4bc718de-97da-4a4d-a380-9056d4d8bae1.png)
 
 ***

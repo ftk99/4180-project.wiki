@@ -5,7 +5,7 @@
 
 ***
 
-**Team Members: Colin Chen,  Beaudly Leriche, Rafael Laury,  Andrew Cline, Ashaan Facey, Colin Chen**
+**Team Members: Colin Chen,  Beaudly Leriche, Rafael Laury,  Andrew Cline, Ashaan Facey**
 (from left to right)
 
 

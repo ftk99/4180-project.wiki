@@ -47,10 +47,20 @@ Tasks Completed
 ***
 
 # Parts List
+* mbed LPC1768
+* WS2812  LED strip
+* 2x HC-SR04 Sonar Sensor
+* Android phone - Bluefruit LE Connect for iOS and Android
+* DC Motor
+* old RC car
+* Sparkfun Speaker 8ohm .5W 
 
+*** 
 
 # Schematic and Connection Table
 ![ECE4180_schematic](https://user-images.githubusercontent.com/104608117/165953341-4bc718de-97da-4a4d-a380-9056d4d8bae1.png)
+
+***
 
 # Future Works
 * Successfully created a car we can control via Bluetooth

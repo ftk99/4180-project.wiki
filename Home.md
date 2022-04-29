@@ -13,6 +13,8 @@ We had an old RC car that didn't really work well. the RC car rebuilt using mbed
 , audio output and LED strips 
 
 # Parts List
+![blockdiagram](https://user-images.githubusercontent.com/104608117/165888916-8e067445-3dc4-48bc-972b-630cb571f06e.jpg)
+
 
 # Connection Table
 

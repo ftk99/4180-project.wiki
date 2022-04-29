@@ -7,8 +7,7 @@ Georgia Institute Technology
 (from left to right)
 
 
-![IMG_6713](https://user-images.githubusercontent.com/104608117/165966739-25a19401-5fec-4245-b13e-72961a4efd54.jpg)
-
+![IMG-2144](https://user-images.githubusercontent.com/104608117/165966958-43f30ebd-b7cc-4b71-a8e5-63fe10a6f7ba.jpg)
 
 ***
 ![IMG_6713](https://user-images.githubusercontent.com/104608117/165966545-0472f7cd-f2b0-4848-8e61-501e6719db3d.jpg)

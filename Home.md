@@ -9,5 +9,14 @@ Georgia Institute Technology
 
 ![maxx](https://user-images.githubusercontent.com/104608117/165885133-9e6ee963-de83-4827-9f08-368202198940.jpeg)
 
-RC car rebuilt using mbed and other electronics with extra functionalities added such as Bluetooth control and a back-up sensor using sonar radars
+We had an old RC car that didn't really work well. the RC car rebuilt using mbed and other electronics with extra functionalities added such as Bluetooth control and a back-up sensor using sonar radars
 , audio output and LED strips 
+
+# Parts List
+
+# Connection Table
+
+# Source code 
+
+
+

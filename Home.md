@@ -1,8 +1,7 @@
-# Project Idea
+# The Bluetooth Batmobile
 
 
-## The Bluetooth Batmobile
-Georgia Institute Technology 
+**Georgia Institute Technology** 
 
 ***
 

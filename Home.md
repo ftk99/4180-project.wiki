@@ -20,6 +20,7 @@ We had an old RC car that didn't really work well. the RC car rebuilt using mbed
 
 
 # Schematic and Connection Table
+![blockdiagram](https://user-images.githubusercontent.com/104608117/165953216-dbc6c2f3-0e07-41a8-a37c-52db7d618250.jpg)
 
 
 # Source code 

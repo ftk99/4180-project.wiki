@@ -3,6 +3,9 @@
 
 ## The Bluetooth Batmobile
 Georgia Institute Technology 
+
+***
+
 **Team Members: Colin Chen,  Beaudly Leriche, Rafael Laury,  Andrew Cline, Ashaan Facey, Colin Chen**
 (from left to right)
 
